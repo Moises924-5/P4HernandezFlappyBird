@@ -19,19 +19,23 @@ MonoBehaviour:
   dependencies:
   - dependency: {fileID: 7400000, guid: 12ba6a3966490ee46b62e62389f6743a, type: 2}
     instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: 726bd8ddd2e755c479389bf292699764, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 9100000, guid: f7123ae8a343a0e41a196026aadb16a4, type: 2}
     instantiationMode: 0
   - dependency: {fileID: 2800000, guid: fe239c8a5059ba54eb73199abb5a0782, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 6410655107997510650, guid: a439d1ee46a09f545875a64a2ae08eec, type: 3}
     instantiationMode: 0
   - dependency: {fileID: 2800000, guid: 4c15414c4188421458a1599b5a0ba784, type: 3}
     instantiationMode: 0
   - dependency: {fileID: 12800000, guid: e516d5feb649e744080e0f1512e37b7d, type: 3}
     instantiationMode: 1
-  - dependency: {fileID: 7400000, guid: 153b86d4c32759249a23da651cbea914, type: 2}
-    instantiationMode: 0
   - dependency: {fileID: 7400000, guid: 7000f41e2818d1041909467a942a0147, type: 2}
     instantiationMode: 0
   - dependency: {fileID: 2800000, guid: 62ee0169158559e4ebbeea1f6a794af9, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 7400000, guid: 153b86d4c32759249a23da651cbea914, type: 2}
     instantiationMode: 0
   templatePipeline: {fileID: 0}
   badge: {fileID: 0}

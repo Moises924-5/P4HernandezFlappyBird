@@ -504,6 +504,7 @@ GameObject:
   m_Component:
   - component: {fileID: 530045362}
   - component: {fileID: 530045361}
+  - component: {fileID: 530045363}
   m_Layer: 0
   m_Name: GameController
   m_TagString: Untagged
@@ -524,6 +525,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameOverText: {fileID: 1017884692}
+  scoreText: {fileID: 672763654}
   gameOver: 0
   scrollSpeed: -1.5
 --- !u!4 &530045362
@@ -541,6 +543,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &530045363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 530045360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2c9cb0b022b21a448099c48feb7f4a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  columnPoolSize: 5
+  columnPrefab: {fileID: 6410655107997510650, guid: a439d1ee46a09f545875a64a2ae08eec, type: 3}
+  spawnRate: 4
+  colmnMin: -2
+  colmnMax: 2
 --- !u!1 &657238104
 GameObject:
   m_ObjectHideFlags: 0
